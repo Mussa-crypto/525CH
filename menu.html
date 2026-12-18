@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>525 Specialty Coffee | Menu</title>
+  <meta name="description" content="The full 525 Specialty Coffee menu with prices in Iraqi dinars.">
+  <link rel="icon" type="image/png" href="images/logo.png">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="menu">
+<a class="skip-link" href="#main" data-i18n="skip">Skip to main content</a>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="index.html">
+      <img src="images/logo.png" width="63" height="46" alt="525 Five Two Five Specialty Coffee logo" data-i18n-alt="alt_logo">
+      <span class="brand-name" dir="ltr">525 Specialty Coffee</span>
+    </a>
+    <nav class="site-nav" id="siteNav" aria-label="Main navigation" data-i18n-aria="aria_nav">
+      <ul>
+          <li><a href="index.html" data-i18n="nav_home">Home</a></li>
+          <li><a href="about.html" data-i18n="nav_about">About</a></li>
+          <li><a href="menu.html" aria-current="page" data-i18n="nav_menu">Menu</a></li>
+          <li><a href="contact.html" data-i18n="nav_contact">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="header-actions">
+      <button class="lang-btn" id="langBtn" type="button">
+        <span data-i18n="lang_switch">العربية</span>
+      </button>
+      <button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="siteNav" aria-label="Menu" data-i18n-aria="aria_menu">
+        <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main" tabindex="-1">
+  <section class="page-head">
+    <div class="container">
+      <h1 data-i18n="menu_title">Our Menu</h1>
+      <p data-i18n="menu_lead">Prices are in Iraqi dinars (IQD). M means medium and L means large.</p>
+    </div>
+  </section>
+
+  <section class="section" aria-label="Our Menu" data-i18n-aria="menu_title">
+    <div class="container">
+      <div class="filters" role="group" aria-label="Menu categories" data-i18n-aria="aria_filters">
+        <button class="filter-btn" type="button" data-filter="all" aria-pressed="true" data-i18n="filter_all">All</button>
+        <button class="filter-btn" type="button" data-filter="cold" aria-pressed="false" data-i18n="cat_cold">Cold Drinks</button>
+        <button class="filter-btn" type="button" data-filter="matcha" aria-pressed="false" data-i18n="cat_matcha">Matcha</button>
+        <button class="filter-btn" type="button" data-filter="smoothie" aria-pressed="false" data-i18n="cat_smoothie">Smoothie</button>
+        <button class="filter-btn" type="button" data-filter="mojito" aria-pressed="false" data-i18n="cat_mojito">Mojito</button>
+        <button class="filter-btn" type="button" data-filter="hot" aria-pressed="false" data-i18n="cat_hot">Hot Drinks</button>
+        <button class="filter-btn" type="button" data-filter="specialty" aria-pressed="false" data-i18n="cat_specialty">Specialty Coffee</button>
+        <button class="filter-btn" type="button" data-filter="frappe" aria-pressed="false" data-i18n="cat_frappe">Frappuccino</button>
+        <button class="filter-btn" type="button" data-filter="juice" aria-pressed="false" data-i18n="cat_juice">Fresh Juice</button>
+      </div>
+      <div id="menuList"></div>
+      <p class="menu-source" data-i18n="menu_source">Names and prices follow the official 525 menu.</p>
+    </div>
+  </section>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <img src="images/logo.png" width="88" height="64" alt="525 Five Two Five Specialty Coffee logo" data-i18n-alt="alt_logo">
+        <p data-i18n="footer_text">Specialty coffee in Iraq.</p>
+      </div>
+      <div>
+        <h2 data-i18n="footer_links">Quick links</h2>
+        <ul>
+          <li><a href="index.html" data-i18n="nav_home">Home</a></li>
+          <li><a href="about.html" data-i18n="nav_about">About</a></li>
+          <li><a href="menu.html" data-i18n="nav_menu">Menu</a></li>
+          <li><a href="contact.html" data-i18n="nav_contact">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2 data-i18n="footer_follow">Follow us</h2>
+        <ul>
+          <li><a href="https://www.instagram.com/525.coffee.iraq/" target="_blank" rel="noopener noreferrer" dir="ltr">@525.coffee.iraq</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p data-i18n="footer_copy">© 2026 525 Specialty Coffee. All rights reserved.</p>
+      <p data-i18n="footer_note">Student website project. Menu names and prices follow the official 525 menu.</p>
+    </div>
+  </div>
+</footer>
+<button class="back-to-top" id="backToTop" type="button" aria-label="Back to top" data-i18n-aria="aria_top">&#8593;</button>
+
+<script src="js/script.js"></script>
+</body>
+</html>
